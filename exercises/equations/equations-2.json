@@ -1,0 +1,20 @@
+{
+    "task": [
+        "e + f = 20",
+        "e = 3f",
+        "e = ?",
+        "f = ?"
+    ],
+    "source": "https://www.instagram.com/anishxtech/reel/Dg_SxoECit0/",
+    "solution": [
+        "\\text{Substitute } 3f \\text{ for } e \\text{ in the first equation.}",
+        "3f + f = 20",
+        "\\text{Combine like terms.}",
+        "4f = 20",
+        "\\text{Divide both sides by } 4.",
+        "f = 5",
+        "\\text{Substitute } f = 5 \\text{ into } e = 3f.",
+        "e = 3 \\cdot 5",
+        "e = 15"
+    ]
+}

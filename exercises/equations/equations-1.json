@@ -1,0 +1,10 @@
+{
+    "task": [
+        "2x + 7 = 3x"
+    ],
+    "source": "own source",
+    "solution": [
+        "\\text{substract 2x from both sides}",
+        "7 = x"
+    ]
+}
