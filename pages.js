@@ -77,6 +77,9 @@ Footer.create({
     ]
 })
 
+import { setAppDrawerContent } from "https://nether.click/js/import-app-drawer.js"
+setAppDrawerContent();
+
 function showHome() {
     Vorxel.scrollUp();
     Vorxel.setTitle({ title: "Nether Matheo" });
