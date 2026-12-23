@@ -1,0 +1,12 @@
+{
+    "task": [
+        "2x - 4 = 10"
+    ],
+    "source": "https://chatgpt.com/",
+    "solution": [
+        "\\text{Add } 4 \\text{ to both sides.}",
+        "2x = 14",
+        "\\text{Divide both sides by } 2.",
+        "x = 7"
+    ]
+}

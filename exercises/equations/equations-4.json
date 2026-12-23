@@ -1,0 +1,11 @@
+{
+    "task": [
+        "3x = 18"
+    ],
+    "source": "https://chatgpt.com/",
+    "solution": [
+        "\\text{Divide both sides by } 3.",
+        "x = \\frac{18}{3}",
+        "x = 6"
+    ]
+}

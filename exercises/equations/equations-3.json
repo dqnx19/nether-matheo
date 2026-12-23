@@ -1,0 +1,11 @@
+{
+    "task": [
+        "x + 5 = 12"
+    ],
+    "source": "https://chatgpt.com/",
+    "solution": [
+        "\\text{Subtract } 5 \\text{ from both sides.}",
+        "x = 12 - 5",
+        "x = 7"
+    ]
+}
