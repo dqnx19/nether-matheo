@@ -3,5 +3,10 @@
         "id": "equations",
         "name": "Equations",
         "exercises_count": 2
+    },
+    {
+        "id": "systems-of-equations",
+        "name": "Systems of Equations",
+        "exercises_count": 1
     }
 ]

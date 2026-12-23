@@ -1,20 +1,12 @@
 {
     "task": [
-        "e + f = 20",
-        "e = 3f",
-        "e = ?",
-        "f = ?"
+        "2(x + 10) = 20"
     ],
-    "source": "https://www.instagram.com/anishxtech/reel/Dg_SxoECit0/",
+    "source": "https://www.instagram.com/p/Dg1ZHJdIklm/",
     "solution": [
-        "\\text{Substitute } 3f \\text{ for } e \\text{ in the first equation.}",
-        "3f + f = 20",
-        "\\text{Combine like terms.}",
-        "4f = 20",
-        "\\text{Divide both sides by } 4.",
-        "f = 5",
-        "\\text{Substitute } f = 5 \\text{ into } e = 3f.",
-        "e = 3 \\cdot 5",
-        "e = 15"
+        "\\text{Divide both sides by } 2.",
+        "x + 10 = 10",
+        "\\text{Subtract } 10 \\text{ from both sides.}",
+        "x = 0"
     ]
 }
