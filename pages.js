@@ -1,16 +1,16 @@
 import * as Vorxel from "https://vorxel.nether.click/vorxel/vorxel.js"
 import katex from "https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.mjs";
 
-import * as App from "https://web-ui.nether.click/components/js/App.js"
-import * as Header from "https://web-ui.nether.click/components/js/Header.js"
-import * as Main from "https://web-ui.nether.click/components/js/Main.js"
-import * as Footer from "https://web-ui.nether.click/components/js/Footer.js"
-import * as Cards from "https://web-ui.nether.click/components/js/Cards.js"
-import * as Heading from "https://web-ui.nether.click/components/js/Heading.js"
-import * as Button from "https://web-ui.nether.click/components/js/Button.js"
-import * as DetailsPanel from "https://web-ui.nether.click/components/js/DetailsPanel.js"
-import * as Text from "https://web-ui.nether.click/components/js/Text.js"
-import * as Popup from "https://web-ui.nether.click/components/js/Popup.js"
+import * as App from "https://resolvedui.nether.click/components/js/App.js"
+import * as Header from "https://resolvedui.nether.click/components/js/Header.js"
+import * as Main from "https://resolvedui.nether.click/components/js/Main.js"
+import * as Footer from "https://resolvedui.nether.click/components/js/Footer.js"
+import * as Cards from "https://resolvedui.nether.click/components/js/Cards.js"
+import * as Heading from "https://resolvedui.nether.click/components/js/Heading.js"
+import * as Button from "https://resolvedui.nether.click/components/js/Button.js"
+import * as DetailsPanel from "https://resolvedui.nether.click/components/js/DetailsPanel.js"
+import * as Text from "https://resolvedui.nether.click/components/js/Text.js"
+import * as Popup from "https://resolvedui.nether.click/components/js/Popup.js"
 
 App.useStyles();
 Header.useStyles();
